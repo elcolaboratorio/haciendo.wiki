@@ -16,9 +16,11 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + Carpinteria y diseño de mobilario digital (cnc-corteláser).  
 + Programación de microcontroladores y electrónica.
 + Robótica y computación física. 
-+ Diseño textil y electro-téxtiles (wearable).
 + Agricultura y biología abierta (biolab). 
++ Neoalquimia (biolab)
++ Diseño textil y electro-téxtiles (wearable).
 + Lenguaje audiovisual, video-fotografía, internet.
++ Técnicas gráficas. Narrativas, fanzinoteca. 
  
  
 
