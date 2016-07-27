@@ -21,8 +21,9 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + Diseño textil y electro-téxtiles (wearable).
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
++ Programación, visualización y videojuegos.
 
-****
+**Actividades**
  
  
 
