@@ -25,9 +25,18 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 
 **Actividades**
  
-Madera
 
-Butaco
+**+ Carpinteria y diseño de mobilario digital (cnc-corteláser).**
+
+Silla plegable, fácil de ensamblar. nivel 1 
+
+![](http://www.instructables.com/file/FRWGEUIGSUSNWDH/)
+
+Silla inclinación. nivel 2 
+
+![](http://cdn.instructables.com/FLP/RY3P/IDWXPWAV/FLPRY3PIDWXPWAV.MEDIUM.jpg)
+
+Butaco cnc/corte laser/carpinteria. http://www.thingiverse.com/thing:120229
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/fc/f3/40/2f/ba/OneRoom_9-10-13_037_preview_featured.jpg)
 
@@ -35,7 +44,11 @@ Butaco
 Silla cnc/corte láser
 http://www.instructables.com/id/Puzzle-Chair/
 
-![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg) 
+![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg)
+
+Silla corte laser/carpinteria. unido con zip tie
+
+ ![](http://cdn.instructables.com/FX3/1HRU/HRKR0D8H/FX31HRUHRKR0D8H.LARGE.jpg)
 
 -----
 
