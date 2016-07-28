@@ -46,7 +46,7 @@ http://www.instructables.com/id/Puzzle-Chair/
 
 ![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg)
 
-Silla corte laser/carpinteria. unido con zip tie
+Silla corte laser/carpinteria. unido con zip tie http://www.instructables.com/id/Zip-Tie-Lounge-Chair/
 
  ![](http://cdn.instructables.com/FX3/1HRU/HRKR0D8H/FX31HRUHRKR0D8H.LARGE.jpg)
 
