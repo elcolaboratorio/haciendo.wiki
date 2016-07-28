@@ -29,8 +29,11 @@ Madera
 
 Butaco
 
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/fc/f3/40/2f/ba/OneRoom_9-10-13_037_preview_featured.jpg)
+
 
 Silla cnc/corte láser
+
 ![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg) 
 
 
