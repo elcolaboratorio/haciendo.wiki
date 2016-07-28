@@ -25,7 +25,13 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 
 **Actividades**
  
- 
+Madera
+
+Butaco
+
+
+Silla cnc/corte láser
+![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg) 
 
 
 
