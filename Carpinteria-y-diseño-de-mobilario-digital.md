@@ -82,6 +82,10 @@ Mesa para niños http://www.instructables.com/id/Kids-Picnic-Table-2/
 
 ![](http://cdn.instructables.com/FH3/UGN5/H6S49JA5/FH3UGN5H6S49JA5.MEDIUM.jpg)
 
+http://www.instructables.com/id/Flat-Pack-Picnic-Table-From-1-Sheet-of-Plywood/
+
+![](http://cdn.instructables.com/FRL/PSWJ/IN4TTTKC/FRLPSWJIN4TTTKC.MEDIUM.jpg)
+
 -----
 
 Estanteria http://www.instructables.com/id/Interlockingintertwining-Crate-Shelves/
