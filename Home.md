@@ -33,8 +33,18 @@ Butaco
 
 
 Silla cnc/corte láser
+http://www.instructables.com/id/Puzzle-Chair/
 
 ![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg) 
+
+-----
+
+http://www.thingiverse.com/thing:338
+
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/4f/b6/e1/22/62/3319486521_4c64a8d5cf_o_display_large_preview_featured.jpg)
+
+-----
+
 
 
 
