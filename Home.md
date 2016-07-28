@@ -28,11 +28,11 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 
 **+ Carpinteria y diseño de mobilario digital (cnc-corteláser).**
 
-Silla plegable, fácil de ensamblar. nivel 1 
+Silla plegable, fácil de ensamblar. nivel 1 http://www.instructables.com/id/Small-Foldable-Chair/
 
-![](http://www.instructables.com/file/FRWGEUIGSUSNWDH/)
+![](http://cdn.instructables.com/FRW/GEUI/GSUSNWDH/FRWGEUIGSUSNWDH.MEDIUM.jpg)
 
-Silla inclinación. nivel 2 
+Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair/
 
 ![](http://cdn.instructables.com/FLP/RY3P/IDWXPWAV/FLPRY3PIDWXPWAV.MEDIUM.jpg)
 
