@@ -32,6 +32,8 @@ http://www.thingiverse.com/thing:338
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/4f/b6/e1/22/62/3319486521_4c64a8d5cf_o_display_large_preview_featured.jpg)
 
 -----
+http://www.instructables.com/id/P9C-Chair-made-with-CNC-Router/
+![](http://cdn.instructables.com/F4X/L8U1/HUB6LFKW/F4XL8U1HUB6LFKW.MEDIUM.jpg)
 
 
 
