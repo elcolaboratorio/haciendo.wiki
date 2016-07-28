@@ -5,19 +5,26 @@ Silla plegable, fácil de ensamblar. nivel 1 http://www.instructables.com/id/Sma
 
 ![](http://cdn.instructables.com/FRW/GEUI/GSUSNWDH/FRWGEUIGSUSNWDH.MEDIUM.jpg)
 
+-----
+
 Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair/
 
 ![](http://cdn.instructables.com/FLP/RY3P/IDWXPWAV/FLPRY3PIDWXPWAV.MEDIUM.jpg)
+
+-----
 
 Butaco cnc/corte laser/carpinteria. http://www.thingiverse.com/thing:120229
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/fc/f3/40/2f/ba/OneRoom_9-10-13_037_preview_featured.jpg)
 
+-----
 
 Silla cnc/corte láser
 http://www.instructables.com/id/Puzzle-Chair/
 
 ![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg)
+
+-----
 
 Silla corte laser/carpinteria. unido con zip tie http://www.instructables.com/id/Zip-Tie-Lounge-Chair/
 
@@ -30,8 +37,14 @@ http://www.thingiverse.com/thing:338
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/4f/b6/e1/22/62/3319486521_4c64a8d5cf_o_display_large_preview_featured.jpg)
 
 -----
+
 http://www.instructables.com/id/P9C-Chair-made-with-CNC-Router/
 ![](http://cdn.instructables.com/F4X/L8U1/HUB6LFKW/F4XL8U1HUB6LFKW.MEDIUM.jpg)
+
+-----
+
+http://www.thingiverse.com/thing:284091
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/ea/57/c7/9a/e8/DSC_8044_preview_featured.jpg)
 
 
 
