@@ -88,6 +88,8 @@ http://www.instructables.com/id/Flat-Pack-Picnic-Table-From-1-Sheet-of-Plywood/
 
 -----
 
+**otros**
+
 Estanteria http://www.instructables.com/id/Interlockingintertwining-Crate-Shelves/
 
 ![](http://cdn.instructables.com/F3N/9CPB/HJF2JY3Z/F3N9CPBHJF2JY3Z.MEDIUM.jpg)
