@@ -1,5 +1,3 @@
-**+ Carpinteria y diseño de mobilario digital (cnc-corteláser
-
 **Sillas**
 
 
