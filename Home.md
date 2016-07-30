@@ -9,6 +9,8 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + generar comunidad que se apropie del espacio físico. 
 + experimentar con pedagogías que redefinan y complementen la escuela.
 + proponer temáticas para el colaboratorio. 
++ poner en diálogo diversos saberes
++ incentivar la mezcla de técnicas y desarrollo de proyectos multidisciplinares
 
 
 **Temario**
