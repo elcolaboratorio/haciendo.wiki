@@ -66,6 +66,8 @@ Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed
 
 -----
 
+mesa ensamble 3d
+
 Mesa folding http://www.instructables.com/id/Easy-Cheap-Folding-Workbench/
 
 ![](http://cdn.instructables.com/FUI/K1NY/HLSHI4OH/FUIK1NYHLSHI4OH.MEDIUM.jpg)
