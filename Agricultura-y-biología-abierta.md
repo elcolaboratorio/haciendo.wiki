@@ -5,6 +5,13 @@ http://www.instructables.com/id/Raised-Bed-Deck-Garden/
 ![](http://cdn.instructables.com/FSO/NGSG/IPMUNRY7/FSONGSGIPMUNRY7.RECTANGLE1.jpg)
 
 -----
+con patas
+
+http://www.instructables.com/id/Raised-Garden-Bed-on-legs/
+
+![](http://cdn.instructables.com/F2I/CH3V/G8LC7MDB/F2ICH3VG8LC7MDB.MEDIUM.jpg)
+
+-----
 
 portatil http://www.instructables.com/id/Mobile-Vegie-Garden/
 
