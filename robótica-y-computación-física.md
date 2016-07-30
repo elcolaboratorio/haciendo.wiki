@@ -1,3 +1,9 @@
+bugbot
+
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/45/1f/69/2a/a1/20150202_091915_preview_featured.jpg)
+
+-----
+
 canbot 
 
 http://www.thingiverse.com/thing:965449
