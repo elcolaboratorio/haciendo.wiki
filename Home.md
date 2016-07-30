@@ -17,7 +17,8 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 
 + [Carpinteria y diseño de mobiliario digital (cnc-corte láser)](https://github.com/elcolaboratorio/haciendo/wiki/Carpinteria-y-dise%C3%B1o-de-mobilario-digital/) 
 + Programación de microcontroladores y electrónica.
-+ Robótica y computación física. 
++ [robótica y computación física](https://github.com/elcolaboratorio/haciendo/wiki/rob%C3%B3tica-y-computaci%C3%B3n-f%C3%ADsica) 
+Robótica y computación física. 
 + Agricultura y biología abierta (biolab). 
 + Neoalquimia (biolab)
 + Diseño textil y electro-téxtiles (wearable).
