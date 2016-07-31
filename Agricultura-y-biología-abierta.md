@@ -47,8 +47,22 @@ http://www.instructables.com/id/100-City-Proof-Garden/
 
 ![](http://cdn.instructables.com/F91/UAOT/IP5P754B/F91UAOTIP5P754B.MEDIUM.jpg)
 
+-----
 
+**compostaje**
 
-** compostaje **
+http://www.instructables.com/id/How-To-Customize-Your-Compost-Bin/
+
+![](http://cdn.instructables.com/FYI/IUXL/I85QOPC9/FYIIUXLI85QOPC9.MEDIUM.jpg)
 
 -----
+
+http://www.instructables.com/id/SoilMaster-18000-prototype/
+
+![](http://cdn.instructables.com/FHA/OIJX/FM2KBDS4/FHAOIJXFM2KBDS4.MEDIUM.jpg)
+
+-----
+
+http://www.instructables.com/id/My-Composting-Toilet/
+
+![](http://cdn.instructables.com/FLW/3V8Q/I7RGF36F/FLW3V8QI7RGF36F.MEDIUM.jpg)
