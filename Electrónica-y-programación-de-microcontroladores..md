@@ -2,6 +2,18 @@
 
 ### 555
 
+piano http://www.instructables.com/id/Simple-Electronic-Piano/
+
+![](http://cdn.instructables.com/FUM/6SUX/IFJYSJQR/FUM6SUXIFJYSJQR.MEDIUM.jpg)
+
+-----
+
+direccional Bici http://www.instructables.com/id/DIY-Bicycle-Turn-Signals/
+
+![](http://cdn.instructables.com/FB5/Z8LD/H19RTHV9/FB5Z8LDH19RTHV9.MEDIUM.jpg)
+
+-----
+
 Simplest High Frequency PWM with NE555 (control PWM motores) http://www.instructables.com/id/Simplest-High-Frequency-PWM-With-NE555/
 
 ![](http://cdn.instructables.com/FAI/H6I3/IQ150Z1N/FAIH6I3IQ150Z1N.MEDIUM.jpg)
@@ -19,6 +31,10 @@ Pintura conductiva http://www.instructables.com/id/Building-a-Noise-Maker-with-B
 ![](http://cdn.instructables.com/FMS/KUYD/H6MF31E1/FMSKUYDH6MF31E1.MEDIUM.jpg)
 
 -----
+
+On-off switch http://www.instructables.com/id/Making-a-Touch-Sensitive-OnOff-Circuit-with-Bare-/
+
+![](http://cdn.instructables.com/F1B/47Q7/H5W8ABTG/F1B47Q7H5W8ABTG.MEDIUM.jpg)
 
 
 ### 386
