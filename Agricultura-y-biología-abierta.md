@@ -68,3 +68,15 @@ http://www.instructables.com/id/SoilMaster-18000-prototype/
 http://www.instructables.com/id/My-Composting-Toilet/
 
 ![](http://cdn.instructables.com/FLW/3V8Q/I7RGF36F/FLW3V8QI7RGF36F.MEDIUM.jpg)
+
+-----
+
+http://www.instructables.com/id/Wheelie-Bin-Composter/
+
+![](http://cdn.instructables.com/FHR/Z46U/GT2P3E0T/FHRZ46UGT2P3E0T.MEDIUM.jpg)
+
+-----
+
+compostera de rotación http://www.instructables.com/id/Rotating-Bin-Composter/
+
+![](http://cdn.instructables.com/F99/31EM/I84BE8MT/F9931EMI84BE8MT.MEDIUM.jpg)
