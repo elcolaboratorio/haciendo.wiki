@@ -4,7 +4,7 @@
 
 piano http://www.instructables.com/id/Simple-Electronic-Piano/
 
-![](http://cdn.instructables.com/FUM/6SUX/IFJYSJQR/FUM6SUXIFJYSJQR.MEDIUM.jpg)
+![](http://cdn.instructables.com/FY2/Y4R6/IFJYSE8Z/FY2Y4R6IFJYSE8Z.MEDIUM.jpg)
 
 -----
 
