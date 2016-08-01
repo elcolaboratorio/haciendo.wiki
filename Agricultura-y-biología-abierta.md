@@ -123,3 +123,27 @@ gusano ikea http://www.instructables.com/id/Simple-DIY-Wormery/
 
 ![](http://cdn.instructables.com/FLP/EZV6/G43E4M06/FLPEZV6G43E4M06.MEDIUM.jpg)
 
+-----
+
+### Sistemas de riego
+
+de gravedad http://www.instructables.com/id/Gravity-Fed-Self-Watering-Homemade-Earth-bucket/
+
+![](http://cdn.instructables.com/FE0/YIEQ/HWMYEA57/FE0YIEQHWMYEA57.LARGE.jpg)
+
+-----
+
+filtro de agua http://www.instructables.com/id/Water-Filter-2/
+
+![](http://cdn.instructables.com/FB3/QJYJ/IQLI7H4H/FB3QJYJIQLI7H4H.MEDIUM.jpg)
+
+-----
+
+sistema de riego eléctrico
+
+![](http://cdn.instructables.com/F8T/7BO2/IFOB8P46/F8T7BO2IFOB8P46.MEDIUM.jpg)
+
+
+
+
+
