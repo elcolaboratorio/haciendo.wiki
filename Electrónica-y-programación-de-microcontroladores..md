@@ -39,7 +39,7 @@ Micrófono amplificado http://www.instructables.com/id/Ultra-Sensitive-Spy-Ear/
 
 Detector de celulares y ondas electromagnéticas http://www.instructables.com/id/Simple-Cellphone-Detector-callmobile-data/
 
-![](http://cdn.instructables.com/F1O/N0IV/GWPDTA6I/F1ON0IVGWPDTA6I.MEDIUM.jpg)
+![](http://cdn.instructables.com/FQX/BQZG/IAWDRHG9/FQXBQZGIAWDRHG9.MEDIUM.jpg)
 
 -----
 
