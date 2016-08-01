@@ -16,7 +16,6 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 **Temario**
 
 + [Carpinteria y diseño de mobiliario digital (cnc-corte láser)](https://github.com/elcolaboratorio/haciendo/wiki/Carpinteria-y-dise%C3%B1o-de-mobilario-digital/) 
-+ Programación de microcontroladores y electrónica.
 + [Robótica y computación física](https://github.com/elcolaboratorio/haciendo/wiki/rob%C3%B3tica-y-computaci%C3%B3n-f%C3%ADsica). 
 + [Agricultura y biología abierta (biolab)](https://github.com/elcolaboratorio/haciendo/wiki/Agricultura-y-biolog%C3%ADa-abierta)
 + Neoalquimia (biolab)
@@ -24,4 +23,5 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
 + Programación, visualización y videojuegos.
+[+ Electrónica y programación de microcontroladores.](https://github.com/elcolaboratorio/haciendo/wiki/Electr%C3%B3nica-y-programaci%C3%B3n-de-microcontroladores.)
 
