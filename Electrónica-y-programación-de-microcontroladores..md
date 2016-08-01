@@ -4,6 +4,21 @@ Simplest High Frequency PWM with NE555 (control PWM motores) http://www.instruct
 
 ![](http://cdn.instructables.com/FAI/H6I3/IQ150Z1N/FAIH6I3IQ150Z1N.MEDIUM.jpg)
 
+-----
+
+Servo control http://www.instructables.com/id/Drive-Servos-with-a-555-timer-IC/
+
+![](http://cdn.instructables.com/FUT/GPAR/HLJUSVS4/FUTGPARHLJUSVS4.MEDIUM.jpg)
+
+-----
+
+Pintura conductivahttp://www.instructables.com/id/Building-a-Noise-Maker-with-Bare-Paint-and-a-555-t/
+
+![](http://cdn.instructables.com/FM1/D8JU/G8TKCQDH/FM1D8JUG8TKCQDH.MEDIUM.jpg
+
+-----
+
+
 **386**
 
 amplificador de audio
@@ -39,6 +54,8 @@ http://www.instructables.com/id/low-frequency-audio-amplifier-using-the-LM386/
 esquemáticos
 
 ![](http://cdn.instructables.com/F4R/UEW2/FCHYO5KU/F4RUEW2FCHYO5KU.MEDIUM.jpg)
+
+![](http://cdn.instructables.com/FM1/D8JU/G8TKCQDH/FM1D8JUG8TKCQDH.MEDIUM.jpg)
 
 
 **OpaAmp**
