@@ -36,6 +36,20 @@ On-off switch http://www.instructables.com/id/Making-a-Touch-Sensitive-OnOff-Cir
 
 ![](http://cdn.instructables.com/F1B/47Q7/H5W8ABTG/F1B47Q7H5W8ABTG.MEDIUM.jpg)
 
+-----
+
+controlador nivel de agua http://www.instructables.com/id/AUTOMATIC-WATER-CONTROL-WITH-AUTO-SHUT-DOWN-WATER--1/
+
+![](http://cdn.instructables.com/FSJ/BCEY/I28WD0VT/FSJBCEYI28WD0VT.MEDIUM.jpg)
+
+-----
+
+1bit generador de ruido http://www.instructables.com/id/Nandhopper-1-Bit-Noise-Synth/
+
+![](http://cdn.instructables.com/FG5/Q6J4/FOHXBNLC/FG5Q6J4FOHXBNLC.MEDIUM.jpg)
+
+-----
+
 
 ### 386
 
@@ -87,4 +101,20 @@ http://www.instructables.com/id/The-Opa-Amp-iPod-Amp-for-Aux-In/
 cocomake7 https://cocomake7.github.io/#
 
 ![](http://cocomake7.github.io/images/CocoMake7_2000_attiny85_concept.png)
+
+-----
+
+### Sensores
+
+Touch sensor arduino http://www.instructables.com/id/Touche-for-Arduino-Advanced-touch-sensing/
+
+![](http://cdn.instructables.com/FB0/KURN/H2TIUAIK/FB0KURNH2TIUAIK.MEDIUM.jpg)
+
+------
+
+Potenciometro digital http://www.instructables.com/id/Digital-Potentiometer-MCP41100-and-Arduino/
+
+![](http://cdn.instructables.com/FG5/T9DK/HI3TY54F/FG5T9DKHI3TY54F.MEDIUM.jpg)
+
+-----
 
