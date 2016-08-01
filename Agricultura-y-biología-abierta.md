@@ -59,6 +59,12 @@ http://www.instructables.com/id/How-To-Customize-Your-Compost-Bin/
 
 -----
 
+torre http://www.instructables.com/id/Composter-Tower/
+
+![](http://cdn.instructables.com/FAZ/IXX2/G3TE0VKO/FAZIXX2G3TE0VKO.MEDIUM.jpg)
+
+-----
+
 http://www.instructables.com/id/SoilMaster-18000-prototype/
 
 ![](http://cdn.instructables.com/FHA/OIJX/FM2KBDS4/FHAOIJXFM2KBDS4.MEDIUM.jpg)
@@ -80,3 +86,15 @@ http://www.instructables.com/id/Wheelie-Bin-Composter/
 compostera de rotación http://www.instructables.com/id/Rotating-Bin-Composter/
 
 ![](http://cdn.instructables.com/F99/31EM/I84BE8MT/F9931EMI84BE8MT.MEDIUM.jpg)
+
+-----
+
+de perro http://www.instructables.com/id/Dog-Waste-Compost-Bin/
+
+![](http://cdn.instructables.com/FO0/V803/GMIGG2B4/FO0V803GMIGG2B4.MEDIUM.jpg)
+
+-----
+
+gusanos http://www.instructables.com/id/A-Worm-Bin-for-Apartments/
+
+![](http://cdn.instructables.com/FWK/MF2P/HTK2IW9Q/FWKMF2PHTK2IW9Q.MEDIUM.jpg)
