@@ -9,12 +9,15 @@ Simplest High Frequency PWM with NE555 (control PWM motores) http://www.instruct
 amplificador de audio
 
 http://www.instructables.com/id/Simple-Analog-Amplifiers/
+
 ![](http://cdn.instructables.com/FTZ/H79G/IQCBEDG8/FTZH79GIQCBEDG8.SMALL.jpg)
 
 ![](http://cdn.instructables.com/F4V/RBQ3/IFSJIRC5/F4VRBQ3IFSJIRC5.MEDIUM.jpg)
 
 **OpaAmp**
+
 http://www.instructables.com/id/The-Opa-Amp-iPod-Amp-for-Aux-In/
+
 ![](http://cdn.instructables.com/FAP/E1Q3/GPAS2RN9/FAPE1Q3GPAS2RN9.MEDIUM.jpg)
 
 
