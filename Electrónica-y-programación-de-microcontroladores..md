@@ -16,7 +16,7 @@ Servo control http://www.instructables.com/id/Drive-Servos-with-a-555-timer-IC/
 
 Pintura conductiva http://www.instructables.com/id/Building-a-Noise-Maker-with-Bare-Paint-and-a-555-t/
 
-![](http://cdn.instructables.com/FM1/D8JU/G8TKCQDH/FM1D8JUG8TKCQDH.MEDIUM.jpg)
+![](http://cdn.instructables.com/FMS/KUYD/H6MF31E1/FMSKUYDH6MF31E1.MEDIUM.jpg)
 
 -----
 
