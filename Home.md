@@ -19,6 +19,8 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + [Robótica y computación física](https://github.com/elcolaboratorio/haciendo/wiki/rob%C3%B3tica-y-computaci%C3%B3n-f%C3%ADsica). 
 + [Agricultura y biología abierta (biolab)](https://github.com/elcolaboratorio/haciendo/wiki/Agricultura-y-biolog%C3%ADa-abierta)
 + Neoalquimia (biolab)
++ construyendo un biolab. 
++ [Biolab](https://github.com/elcolaboratorio/haciendo/wiki/biolab)
 + Diseño textil y electro-téxtiles (wearable).
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
