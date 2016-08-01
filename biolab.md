@@ -1,16 +1,42 @@
 # REFERENTES
 
-### Equipos
+### Equipos DIY
 
 Equipamento genérico laboratorio DIY http://www.gaudi.ch/GaudiLabs/?page_id=19
 
 ![](http://www.gaudi.ch/GaudiLabs/wp-content/uploads/Icon.jpg)
 
-------
+-----
 
-### bio plásticos y materiales
+### filtos de agua
+
+botella http://www.instructables.com/id/Inexpensive-Water-Filter/
+
+![](http://cdn.instructables.com/F0Z/SLU3/IFMVVOB5/F0ZSLU3IFMVVOB5.MEDIUM.jpg)
 
 -----
+
+filtro http://www.instructables.com/id/Inexpensive-Water-Filter/
+
+![](http://cdn.instructables.com/FE3/TQIF/IE08MXEX/FE3TQIFIE08MXEX.MEDIUM.jpg)
+
+-----
+
+### desidratador http://www.instructables.com/id/Solar-Food-Dehydrator-Dryer/
+
+![](http://cdn.instructables.com/FGU/DH6W/G0AMJZEN/FGUDH6WG0AMJZEN.MEDIUM.jpg)
+
+-----
+
+### biogas
+
+biogas generador http://www.instructables.com/id/biogas-generator/
+
+![](http://cdn.instructables.com/FT5/7FUH/HFSH6ZV4/FT57FUHHFSH6ZV4.MEDIUM.jpg)
+
+-----
+
+### bio plásticos y materiales
 
 Receta plástico biodegradable:
 
@@ -37,12 +63,6 @@ Cultivo de kombucha http://www.instructables.com/id/How-to-Make-a-Big-Batch-of-K
 ### MFC (celdas de combustible)
 
 ![](http://cdn.instructables.com/FGJ/9QIM/HKDFFU2S/FGJ9QIMHKDFFU2S.MEDIUM.jpg)
-
------
-
-### Alga luminicente http://www.instructables.com/id/Grow-Your-Own-Bioluminescent-Algae/
-
-![](http://cdn.instructables.com/FR6/1AAB/FGUX7PTN/FR61AABFGUX7PTN.MEDIUM.jpg)
 
 -----
 
