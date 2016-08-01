@@ -1,5 +1,14 @@
 # REFERENTES
 
+
+Equipamento genérico laboratorio DIY http://www.gaudi.ch/GaudiLabs/?page_id=19
+
+![](http://www.gaudi.ch/GaudiLabs/wp-content/uploads/Icon.jpg)
+
+-----
+
+
+
 -----
 
 bio-plástico 
