@@ -98,3 +98,28 @@ de perro http://www.instructables.com/id/Dog-Waste-Compost-Bin/
 gusanos http://www.instructables.com/id/A-Worm-Bin-for-Apartments/
 
 ![](http://cdn.instructables.com/FWK/MF2P/HTK2IW9Q/FWKMF2PHTK2IW9Q.MEDIUM.jpg)
+
+-----
+
+sensor compostera http://www.instructables.com/id/Compost-Sensor/
+
+![](http://cdn.instructables.com/F5A/S3MN/I88LO893/F5AS3MNI88LO893.MEDIUM.jpg)
+
+-----
+
+Apartamento http://www.instructables.com/id/Make-an-Apartment-sized-indoor-Compost-Bin/
+
+![](http://cdn.instructables.com/FH5/UEKA/HWHMW648/FH5UEKAHWHMW648.MEDIUM.jpg)
+
+----- 
+
+gusanos exterior http://www.instructables.com/id/Triple-Bin-Worm-Composter-Vermicompost/ 
+
+![](http://cdn.instructables.com/FD5/EL29/HIUX99TD/FD5EL29HIUX99TD.MEDIUM.jpg)
+
+-----
+
+gusano ikea http://www.instructables.com/id/Simple-DIY-Wormery/
+
+![](http://cdn.instructables.com/FLP/EZV6/G43E4M06/FLPEZV6G43E4M06.MEDIUM.jpg)
+
