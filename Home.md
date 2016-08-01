@@ -23,5 +23,5 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
 + Programación, visualización y videojuegos.
-[+ Electrónica y programación de microcontroladores.](https://github.com/elcolaboratorio/haciendo/wiki/Electr%C3%B3nica-y-programaci%C3%B3n-de-microcontroladores.)
++ [Electrónica y programación de microcontroladores.](https://github.com/elcolaboratorio/haciendo/wiki/Electr%C3%B3nica-y-programaci%C3%B3n-de-microcontroladores.)
 
