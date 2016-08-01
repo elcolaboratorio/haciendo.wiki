@@ -1,3 +1,14 @@
-Cultivo de kombucha 
+# REFERENTES
 
-![](http://cdn.instructables.com/FLP/EZV6/G43E4M06/FLPEZV6G43E4M06.MEDIUM.jpg)
+-----
+
+bio-plástico 
+
+-----
+
+Cultivo de kombucha http://www.instructables.com/id/How-to-Make-a-Big-Batch-of-Kombucha/
+
+![](http://cdn.instructables.com/FDV/O82Z/ZHIEXCFKWS0/FDVO82ZZHIEXCFKWS0.MEDIUM.jpg)
+
+
+
