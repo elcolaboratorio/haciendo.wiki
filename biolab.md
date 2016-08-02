@@ -1,8 +1,30 @@
 # REFERENTES
 
-### Linterna Ultravioleta http://www.instructables.com/id/Ultraviolet-Torch/
+### visualización de microorganismos
+
+Linterna Ultravioleta http://www.instructables.com/id/Ultraviolet-Torch/
 
 ![](http://cdn.instructables.com/F6A/GQ60/GXXSDM1G/F6AGQ60GXXSDM1G.MEDIUM.jpg)
+
+-----
+
+microscopio muy simple para smartphone http://www.instructables.com/id/How-To-Make-Simple-Smartphone-Microscope-40x-170x-/ 
+
+![](http://cdn.instructables.com/FPK/FH25/IABO7RA9/FPKFH25IABO7RA9.MEDIUM.jpg)
+
+-----
+
+láser de microscopios  http://www.instructables.com/id/EASY-Laser-Micro-Scope/
+
+![](http://cdn.instructables.com/FKT/21I5/GLHRZB21/FKT21I5GLHRZB21.MEDIUM.jpg)
+
+----- 
+
+microscopio camara web 
+
+adaptador cámara a microscopio http://www.instructables.com/id/Camera-microscope-adapter-for-less-than-15/ 
+
+![](http://cdn.instructables.com/F5B/H9IT/FYG864XS/F5BH9ITFYG864XS.MEDIUM.jpg)
 
 -----
 
@@ -71,6 +93,10 @@ Cultivo de kombucha http://www.instructables.com/id/How-to-Make-a-Big-Batch-of-K
 ![](http://cdn.instructables.com/FGJ/9QIM/HKDFFU2S/FGJ9QIMHKDFFU2S.MEDIUM.jpg)
 
 -----
+
+### spirulina http://www.instructables.com/id/Food-of-the-Future-Window-DIY-Spirulina-Superfood/
+
+![](http://cdn.instructables.com/FD5/0E93/HJKBQ1HU/FD50E93HJKBQ1HU.MEDIUM.jpg)
 
 
 
