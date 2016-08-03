@@ -1,11 +1,20 @@
 # REFERENTES
 
-**Sillas**
+## Sillas
 
+nivel 1
 
-Silla plegable, fácil de ensamblar. nivel 1 http://www.instructables.com/id/Small-Foldable-Chair/
+Silla plegable, fácil de ensamblar. http://www.instructables.com/id/Small-Foldable-Chair/
 
 ![](http://cdn.instructables.com/FRW/GEUI/GSUSNWDH/FRWGEUIGSUSNWDH.MEDIUM.jpg)
+
+### materiales
+
+1 liston 3x3cms - 2.5 metros.
+1 retazo tela resistente 40x40 cms
+1 tornillo 8cms de largo con tuerca mariposa y arandela.
+1 broca tornillo.
+8 tornillos para madera 4cms   
 
 -----
 
