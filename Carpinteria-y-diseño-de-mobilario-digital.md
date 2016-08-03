@@ -73,6 +73,8 @@ Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed
 
 ![](http://cdn.instructables.com/FF3/WMI6/I95GWDW8/FF3WMI6I95GWDW8.MEDIUM.jpg)
 
+### Materiales
+
 100 gramos en impresión 3D 8h 10m 
 16mts listón 3/8 
 1 tabla de triplex 3mm 1m x 1m
