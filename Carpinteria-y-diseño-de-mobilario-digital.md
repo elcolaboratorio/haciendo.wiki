@@ -18,17 +18,21 @@ Silla plegable, fácil de ensamblar. http://www.instructables.com/id/Small-Folda
 
 -----
 
-Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair/
-
-![](http://cdn.instructables.com/FLP/RY3P/IDWXPWAV/FLPRY3PIDWXPWAV.MEDIUM.jpg)
-
------
-
 Butaco cnc/corte laser/carpinteria. http://www.thingiverse.com/thing:120229
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/fc/f3/40/2f/ba/OneRoom_9-10-13_037_preview_featured.jpg)
 
+### Materiales 
+
+5 laminas de 35x25cms 
+
 -----
+
+Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair/
+
+![](http://cdn.instructables.com/FLP/RY3P/IDWXPWAV/FLPRY3PIDWXPWAV.MEDIUM.jpg)
+
+------
 
 Silla cnc/corte láser
 http://www.instructables.com/id/Puzzle-Chair/
@@ -59,12 +63,6 @@ http://www.thingiverse.com/thing:284091
 
 **Mesas**
 
-Mesa de trabajo portátil http://www.instructables.com/id/Portable-Workshop/
-
-![](http://cdn.instructables.com/FFH/QD3L/IL5J6YIQ/FFHQD3LIL5J6YIQ.MEDIUM.jpg)
-
------
-
 Mesa ensamble simple http://www.instructables.com/id/Potting-Table-Sturdy-and-Simple/
 
 ![](http://cdn.instructables.com/FFV/QICJ/ION4IFXC/FFVQICJION4IFXC.MEDIUM.jpg)
@@ -75,6 +73,9 @@ Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed
 
 ![](http://cdn.instructables.com/FF3/WMI6/I95GWDW8/FF3WMI6I95GWDW8.MEDIUM.jpg)
 
+100 gramos en impresión 3D 8h 10m 
+16mts listón 3/8 
+1 tabla de triplex 3mm 1m x 1m
 -----
 
 mesa ensamble 3d http://www.thingiverse.com/thing:101418
