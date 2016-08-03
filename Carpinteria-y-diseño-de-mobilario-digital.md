@@ -11,9 +11,13 @@ Silla plegable, fácil de ensamblar. http://www.instructables.com/id/Small-Folda
 ### materiales
 
 1 liston 3x3cms - 2.5 metros.
+
 1 retazo tela resistente 40x40 cms
+
 1 tornillo 8cms de largo con tuerca mariposa y arandela.
+
 1 broca tornillo.
+
 8 tornillos para madera 4cms   
 
 -----
@@ -73,16 +77,19 @@ Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed
 
 ![](http://cdn.instructables.com/FF3/WMI6/I95GWDW8/FF3WMI6I95GWDW8.MEDIUM.jpg)
 
-### Materiales
-
-100 gramos en impresión 3D 8h 10m 
-16mts listón 3/8 
-1 tabla de triplex 3mm 1m x 1m
 -----
 
 mesa ensamble 3d http://www.thingiverse.com/thing:101418
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/ab/1a/54/fb/7c/DT_C_preview_featured.jpg)
+
+### Materiales
+
+100 gramos en impresión 3D 8h 10m 
+
+16mts listón 3/8 
+
+1 tabla de triplex 3mm 1m x 1m
 
 -----
 
