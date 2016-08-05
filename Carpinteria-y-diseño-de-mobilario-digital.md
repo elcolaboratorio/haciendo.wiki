@@ -145,6 +145,28 @@ https://www.thingiverse.com/thing:1279971
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/b4/ee/5f/f7/c7/5ed9f07e31a3b147bcfe3b318e66e42b_preview_featured.jpg)
 
+-----
+
+Casa de pájaros http://www.instructables.com/id/See-Thru-Pallet-Birdhouse/
+
+![](http://cdn.instructables.com/FYZ/AU5X/HXC4KMVJ/FYZAU5XHXC4KMVJ.MEDIUM.jpg)
+
+-----
+
+apoyo para laptop 
+
+![](http://cdn.instructables.com/FOP/4NDO/I72OZGOO/FOP4NDOI72OZGOO.MEDIUM.jpg)
+
+-----
+
+http://www.instructables.com/file/FWABCD9HW0FV44N/
+![]( http://cdn.instructables.com/FWA/BCD9/HW0FV44N/FWABCD9HW0FV44N.MEDIUM.jpg)
+
+-----
+
+![](https://paletsymuebles.com/wp-content/uploads/2015/08/tumbona-035.jpg)
+
+
 
 
 
