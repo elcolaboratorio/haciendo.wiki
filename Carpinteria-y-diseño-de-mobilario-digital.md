@@ -1,6 +1,6 @@
 # ACTIVIDADES
 
-## Laboratorio de maderas (inducción al taller 3h)
+## inducción a maderas (inducción al taller 3h)
 
 Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas y herramientas que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio aplicando lo aprendido. 
 
@@ -9,7 +9,14 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
 
-# REFERENTEShttps://www.facebook.com/
+
+## Laboratorio de maderas (9h)
+
+
+
+
+
+# REFERENTES
 
 ## Sillas
 
