@@ -1,3 +1,11 @@
+# ACTIVIDADES
+
+## Laboratorio de maderas (inducción al taller 3h)
+
+- introducción a las herramientas del taller 
+- introducción a las máquinas 
+- experiencia práctica con objetos en elaboración
+
 # REFERENTES
 
 ## Sillas
