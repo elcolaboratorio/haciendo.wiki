@@ -10,7 +10,13 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 - experiencia práctica con objetos en elaboración (1:30m)
 
 
-## Laboratorio de maderas (9h)
+## Laboratorio de maderas (8h)
+
+- Diseño de un objeto (2h)
+- Corte y proyección del material (2h)
+- ensamblaje de piezas (2h)
+- acabados (2h) 
+
 
 
 
